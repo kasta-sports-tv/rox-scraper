@@ -1,123 +1,6 @@
 {
   "soccer": [
     {
-      "title": "Al Hazm vs Al Nassr",
-      "page": "https://roxiestreams.info/soccer-streams-1",
-      "streams": []
-    },
-    {
-      "title": "Lincoln City vs Wolves",
-      "page": "https://roxiestreams.info/soccer-streams-2",
-      "streams": []
-    },
-    {
-      "title": "Preston North End vs Norwich",
-      "page": "https://roxiestreams.info/soccer-streams-3",
-      "streams": [
-        "https://daffodil.sandhost.qzz.io/ncaa7.m3u8"
-      ]
-    },
-    {
-      "title": "Real Betis vs Rayo Vallecano",
-      "page": "https://roxiestreams.info/soccer-streams-4",
-      "streams": []
-    },
-    {
-      "title": "Frosinone vs Parma",
-      "page": "https://roxiestreams.info/soccer-streams-5",
-      "streams": [
-        "https://daffodil.sandhost.qzz.io/beinhk.m3u8"
-      ]
-    },
-    {
-      "title": "Al Ittifaq vs Al Hilal",
-      "page": "https://roxiestreams.info/soccer-streams-1",
-      "streams": []
-    },
-    {
-      "title": "Bayern MÃ¼nchen vs Hamburger SV",
-      "page": "https://roxiestreams.info/soccer-streams-7",
-      "streams": [
-        "https://daffodil.sandhost.qzz.io/one.m3u8"
-      ]
-    },
-    {
-      "title": "Leeds vs Coventry City",
-      "page": "https://roxiestreams.info/soccer-streams-11",
-      "streams": []
-    },
-    {
-      "title": "Manchester United vs Brentford",
-      "page": "https://roxiestreams.info/soccer-streams-12",
-      "streams": []
-    },
-    {
-      "title": "Birmingham City vs Bolton Wanderers",
-      "page": "https://roxiestreams.info/soccer-streams-9",
-      "streams": []
-    },
-    {
-      "title": "Leicester vs Mansfield",
-      "page": "https://roxiestreams.info/soccer-streams-8",
-      "streams": []
-    },
-    {
-      "title": "Millwall vs Burnley",
-      "page": "https://roxiestreams.info/soccer-streams-3",
-      "streams": [
-        "https://daffodil.sandhost.qzz.io/ncaa7.m3u8"
-      ]
-    },
-    {
-      "title": "West Ham vs Stoke City",
-      "page": "https://roxiestreams.info/soccer-streams-10",
-      "streams": []
-    },
-    {
-      "title": "MÃ¡laga vs Athletic Club",
-      "page": "https://roxiestreams.info/soccer-streams-4",
-      "streams": []
-    },
-    {
-      "title": "Zamalek vs Club Africain",
-      "page": "https://roxiestreams.info/soccer-streams-13",
-      "streams": []
-    },
-    {
-      "title": "Angers SCO vs Lens",
-      "page": "https://roxiestreams.info/soccer-streams-14",
-      "streams": []
-    },
-    {
-      "title": "Torino vs Lazio",
-      "page": "https://roxiestreams.info/soccer-streams-5",
-      "streams": [
-        "https://daffodil.sandhost.qzz.io/beinhk.m3u8"
-      ]
-    },
-    {
-      "title": "Ipswich Town vs Aston Villa",
-      "page": "https://roxiestreams.info/soccer-streams-16",
-      "streams": []
-    },
-    {
-      "title": "Elche vs AtlÃ©tico Madrid",
-      "page": "https://roxiestreams.info/soccer-streams-4",
-      "streams": []
-    },
-    {
-      "title": "Stuttgart vs Frankfurt",
-      "page": "https://roxiestreams.info/soccer-streams-7",
-      "streams": [
-        "https://daffodil.sandhost.qzz.io/one.m3u8"
-      ]
-    },
-    {
-      "title": "Motherwell vs Hibernian",
-      "page": "https://roxiestreams.info/soccer-streams-17",
-      "streams": []
-    },
-    {
       "title": "Inter Milan vs Genoa",
       "page": "https://roxiestreams.info/soccer-streams-15",
       "streams": []
@@ -148,6 +31,16 @@
       "streams": []
     },
     {
+      "title": "Haiti vs Mexico",
+      "page": "https://roxiestreams.info/soccer-streams-27",
+      "streams": []
+    },
+    {
+      "title": "VÃ©lez Sarsfield vs Independiente",
+      "page": "https://roxiestreams.info/soccer-streams-28",
+      "streams": []
+    },
+    {
       "title": "Colo-Colo vs La Serena",
       "page": "https://roxiestreams.info/soccer-streams-21",
       "streams": []
@@ -164,12 +57,17 @@
     },
     {
       "title": "Atlas vs Toluca",
-      "page": "https://roxiestreams.info/soccer-streams-24",
+      "page": "https://roxiestreams.info/soccer-streams-26",
+      "streams": []
+    },
+    {
+      "title": "LAFC vs St. Louis",
+      "page": "https://roxiestreams.info/soccer-streams-29",
       "streams": []
     },
     {
       "title": "AmÃ©rica vs Monterrey",
-      "page": "https://roxiestreams.info/soccer-streams-24",
+      "page": "https://roxiestreams.info/soccer-streams-30",
       "streams": []
     },
     {
@@ -403,7 +301,9 @@
     {
       "title": "Montreal Canadiens vs Vegas Golden Knights",
       "page": "https://roxiestreams.info/nhl-streams-1",
-      "streams": []
+      "streams": [
+        "https://daffodil.sandhost.qzz.io/nhl.m3u8"
+      ]
     },
     {
       "title": "Tampa Bay Lightning vs Florida Panthers",
@@ -418,12 +318,16 @@
     {
       "title": "Winnipeg Jets vs New Jersey Devils",
       "page": "https://roxiestreams.info/nhl-streams-4",
-      "streams": []
+      "streams": [
+        "https://daffodil.sandhost.qzz.io/nhl4.m3u8"
+      ]
     },
     {
       "title": "Calgary Flames vs New York Rangers",
       "page": "https://roxiestreams.info/nhl-streams-5",
-      "streams": []
+      "streams": [
+        "https://daffodil.sandhost.qzz.io/nhl5.m3u8"
+      ]
     },
     {
       "title": "Toronto Maple Leafs vs Pittsburgh Penguins",
@@ -453,7 +357,9 @@
     {
       "title": "San Jose Sharks vs Colorado Avalanche",
       "page": "https://roxiestreams.info/nhl-streams-11",
-      "streams": []
+      "streams": [
+        "https://daffodil.sandhost.qzz.io/nhl11.m3u8"
+      ]
     },
     {
       "title": "Anaheim Ducks vs Los Angeles Kings",
@@ -462,8 +368,10 @@
     },
     {
       "title": "Edmonton Oilers vs Seattle Kraken",
-      "page": "https://roxiestreams.info/nhl-streams-7",
-      "streams": []
+      "page": "https://roxiestreams.info/nhl-streams-4",
+      "streams": [
+        "https://daffodil.sandhost.qzz.io/nhl4.m3u8"
+      ]
     }
   ],
   "fighting": [
@@ -480,7 +388,9 @@
     {
       "title": "WWE Survivor Series",
       "page": "https://roxiestreams.info/wwe-streams",
-      "streams": []
+      "streams": [
+        "https://daffodil.sandhost.qzz.io/wwe.m3u8"
+      ]
     },
     {
       "title": "RAF 15: Cejudo vs. Song",
