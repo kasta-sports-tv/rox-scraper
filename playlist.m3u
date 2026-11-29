@@ -1,19 +1,1 @@
 #EXTM3U
-#EXTINF:-1 group-title="nfl",Central Michigan vs Ball State
-https://daffodil.sandhost.qzz.io/ncaa7.m3u8
-#EXTINF:-1 group-title="nfl",Jacksonville State vs Delaware
-https://daffodil.sandhost.qzz.io/ncaa7.m3u8
-#EXTINF:-1 group-title="nfl",Nevada vs UNLV
-https://daffodil.sandhost.qzz.io/ncaa7.m3u8
-#EXTINF:-1 group-title="nhl",Montreal Canadiens vs Vegas Golden Knights
-https://daffodil.sandhost.qzz.io/nhl.m3u8
-#EXTINF:-1 group-title="nhl",Winnipeg Jets vs New Jersey Devils
-https://daffodil.sandhost.qzz.io/nhl4.m3u8
-#EXTINF:-1 group-title="nhl",Calgary Flames vs New York Rangers
-https://daffodil.sandhost.qzz.io/nhl5.m3u8
-#EXTINF:-1 group-title="nhl",San Jose Sharks vs Colorado Avalanche
-https://daffodil.sandhost.qzz.io/nhl11.m3u8
-#EXTINF:-1 group-title="nhl",Edmonton Oilers vs Seattle Kraken
-https://daffodil.sandhost.qzz.io/nhl4.m3u8
-#EXTINF:-1 group-title="fighting",WWE Survivor Series
-https://daffodil.sandhost.qzz.io/wwe.m3u8
