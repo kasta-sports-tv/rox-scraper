@@ -1,1 +1,7 @@
 #EXTM3U
+#EXTINF:-1 group-title="football",Udinese vs Fiorentina
+https://daffodil.sandhost.qzz.io/cbssn.m3u8
+#EXTINF:-1 group-title="football",Swansea City vs Cardiff City
+https://daffodil.sandhost.qzz.io/foot.m3u8
+#EXTINF:-1 group-title="football",Hearts vs Celtic
+https://daffodil.sandhost.qzz.io/foot.m3u8

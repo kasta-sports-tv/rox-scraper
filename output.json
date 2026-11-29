@@ -1,19 +1,18 @@
 {
   "soccer": [
     {
-      "title": "Portland Timbers vs Dallas",
-      "page": "https://roxiestreams.info/soccer-streams-25",
-      "streams": []
-    },
-    {
       "title": "Udinese vs Fiorentina",
       "page": "https://roxiestreams.info/soccer-streams-1",
-      "streams": []
+      "streams": [
+        "https://daffodil.sandhost.qzz.io/cbssn.m3u8"
+      ]
     },
     {
       "title": "Swansea City vs Cardiff City",
       "page": "https://roxiestreams.info/soccer-streams-2",
-      "streams": []
+      "streams": [
+        "https://daffodil.sandhost.qzz.io/foot.m3u8"
+      ]
     },
     {
       "title": "Everton vs Liverpool",
@@ -68,7 +67,9 @@
     {
       "title": "Hearts vs Celtic",
       "page": "https://roxiestreams.info/soccer-streams-2",
-      "streams": []
+      "streams": [
+        "https://daffodil.sandhost.qzz.io/foot.m3u8"
+      ]
     },
     {
       "title": "Barcelona vs Deportivo La CoruÃ±a",
