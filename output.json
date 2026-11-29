@@ -3,16 +3,12 @@
     {
       "title": "Udinese vs Fiorentina",
       "page": "https://roxiestreams.info/soccer-streams-1",
-      "streams": [
-        "https://daffodil.sandhost.qzz.io/cbssn.m3u8"
-      ]
+      "streams": []
     },
     {
       "title": "Swansea City vs Cardiff City",
       "page": "https://roxiestreams.info/soccer-streams-2",
-      "streams": [
-        "https://daffodil.sandhost.qzz.io/foot.m3u8"
-      ]
+      "streams": []
     },
     {
       "title": "Everton vs Liverpool",
@@ -67,9 +63,7 @@
     {
       "title": "Hearts vs Celtic",
       "page": "https://roxiestreams.info/soccer-streams-2",
-      "streams": [
-        "https://daffodil.sandhost.qzz.io/foot.m3u8"
-      ]
+      "streams": []
     },
     {
       "title": "Barcelona vs Deportivo La CoruÃ±a",
@@ -211,7 +205,7 @@
     },
     {
       "title": "Los Angeles Clippers vs Golden State Warriors",
-      "page": "https://roxiestreams.info/nba-streams-9",
+      "page": "https://roxiestreams.info/nba-streams-3",
       "streams": []
     },
     {
@@ -259,12 +253,16 @@
     {
       "title": "Washington Commanders vs Arizona Cardinals",
       "page": "https://roxiestreams.info/nfl-streams-8",
-      "streams": []
+      "streams": [
+        "https://daffodil.formaturamaxi.com.br/nfl8.m3u8"
+      ]
     },
     {
       "title": "Seattle Seahawks vs San Francisco 49ers",
       "page": "https://roxiestreams.info/nfl-streams-9",
-      "streams": []
+      "streams": [
+        "https://daffodil.formaturamaxi.com.br/nfl9.m3u8"
+      ]
     },
     {
       "title": "Las Vegas Raiders vs Cleveland Browns",
@@ -280,7 +278,7 @@
     },
     {
       "title": "Vancouver Canucks vs Boston Bruins",
-      "page": "https://roxiestreams.info/nhl-streams-2",
+      "page": "https://roxiestreams.info/nhl-streams-1",
       "streams": []
     }
   ],
