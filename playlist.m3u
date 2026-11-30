@@ -1,9 +1,13 @@
 #EXTM3U
-#EXTINF:-1 group-title="nfl",New Orleans Saints vs Cincinnati Bengals
+#EXTINF:-1 group-title="football",GÃ¶ztepe vs Trabzonspor
+https://daffodil.formaturamaxi.com.br/bein.m3u8
+#EXTINF:-1 group-title="football",BeÅiktaÅ vs Galatasaray
+https://daffodil.formaturamaxi.com.br/bein.m3u8
+#EXTINF:-1 group-title="football",Espanyol vs Getafe
+https://daffodil.formaturamaxi.com.br/dep.m3u8
+#EXTINF:-1 group-title="football",Benfica vs FamalicÃ£o
+https://daffodil.formaturamaxi.com.br/bein.m3u8
+#EXTINF:-1 group-title="nfl",Carolina Panthers vs Tampa Bay Buccaneers
 https://daffodil.formaturamaxi.com.br/nfl.m3u8
-#EXTINF:-1 group-title="nfl",Washington Commanders vs Arizona Cardinals
-https://daffodil.formaturamaxi.com.br/nfl8.m3u8
-#EXTINF:-1 group-title="nfl",Seattle Seahawks vs San Francisco 49ers
-https://daffodil.formaturamaxi.com.br/nfl9.m3u8
-#EXTINF:-1 group-title="nfl",Las Vegas Raiders vs Cleveland Browns
-https://daffodil.formaturamaxi.com.br/nfl.m3u8
+#EXTINF:-1 group-title="nhl",Ottawa Senators vs Nashville Predators
+https://daffodil.formaturamaxi.com.br/nhl.m3u8
