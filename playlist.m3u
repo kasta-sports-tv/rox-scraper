@@ -1,13 +1,11 @@
 #EXTM3U
-#EXTINF:-1 group-title="football",GÃ¶ztepe vs Trabzonspor
-https://daffodil.formaturamaxi.com.br/bein.m3u8
-#EXTINF:-1 group-title="football",BeÅiktaÅ vs Galatasaray
-https://daffodil.formaturamaxi.com.br/bein.m3u8
-#EXTINF:-1 group-title="football",Espanyol vs Getafe
-https://daffodil.formaturamaxi.com.br/dep.m3u8
-#EXTINF:-1 group-title="football",Benfica vs FamalicÃ£o
-https://daffodil.formaturamaxi.com.br/bein.m3u8
+#EXTINF:-1 group-title="nba",Washington Wizards vs Charlotte Hornets
+https://daffodil.formaturamaxi.com.br/nba.m3u8
+#EXTINF:-1 group-title="nba",Denver Nuggets vs Detroit Pistons
+https://daffodil.formaturamaxi.com.br/nba2.m3u8
 #EXTINF:-1 group-title="nfl",Carolina Panthers vs Tampa Bay Buccaneers
 https://daffodil.formaturamaxi.com.br/nfl.m3u8
-#EXTINF:-1 group-title="nhl",Ottawa Senators vs Nashville Predators
-https://daffodil.formaturamaxi.com.br/nhl.m3u8
+#EXTINF:-1 group-title="fighting",WWE RAW
+https://daffodil.formaturamaxi.com.br/wwe.m3u8
+#EXTINF:-1 group-title="fighting",WWE NXT
+https://daffodil.formaturamaxi.com.br/wwe.m3u8
