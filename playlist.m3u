@@ -1,11 +1,11 @@
 #EXTM3U
-#EXTINF:-1 group-title="nba",Washington Wizards vs Charlotte Hornets
-https://daffodil.formaturamaxi.com.br/nba.m3u8
-#EXTINF:-1 group-title="nba",Denver Nuggets vs Detroit Pistons
-https://daffodil.formaturamaxi.com.br/nba2.m3u8
-#EXTINF:-1 group-title="nfl",Carolina Panthers vs Tampa Bay Buccaneers
-https://daffodil.formaturamaxi.com.br/nfl.m3u8
-#EXTINF:-1 group-title="fighting",WWE RAW
-https://daffodil.formaturamaxi.com.br/wwe.m3u8
-#EXTINF:-1 group-title="fighting",WWE NXT
-https://daffodil.formaturamaxi.com.br/wwe.m3u8
+#EXTINF:-1 group-title="nhl",Calgary Flames vs Detroit Red Wings
+https://daffodil.formaturamaxi.com.br/nhl.m3u8
+#EXTINF:-1 group-title="nhl",Florida Panthers vs New York Islanders
+https://daffodil.formaturamaxi.com.br/nhl2.m3u8
+#EXTINF:-1 group-title="nhl",Vancouver Canucks vs Washington Capitals
+https://daffodil.formaturamaxi.com.br/nhl3.m3u8
+#EXTINF:-1 group-title="nhl",Colorado Avalanche vs Boston Bruins
+https://daffodil.formaturamaxi.com.br/nhl5.m3u8
+#EXTINF:-1 group-title="nhl",Vegas Golden Knights vs Los Angeles Kings
+https://daffodil.formaturamaxi.com.br/nhl.m3u8
