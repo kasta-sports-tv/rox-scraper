@@ -31,14 +31,23 @@
       "streams": []
     },
     {
+      "title": "Club Brugge vs SK Beveren",
+      "page": "https://roxiestreams.info/soccer-streams-10",
+      "streams": []
+    },
+    {
       "title": "Toulouse vs PSG",
       "page": "https://roxiestreams.info/soccer-streams-6",
-      "streams": []
+      "streams": [
+        "https://daffodil.formaturamaxi.com.br/bein.m3u8"
+      ]
     },
     {
       "title": "Bologna vs Roma",
       "page": "https://roxiestreams.info/soccer-streams-7",
-      "streams": []
+      "streams": [
+        "https://daffodil.formaturamaxi.com.br/beinhk.m3u8"
+      ]
     },
     {
       "title": "Sheffield United vs West Ham United",
@@ -48,6 +57,13 @@
     {
       "title": "Deportivo AlavÃ©s vs Espanyol",
       "page": "https://roxiestreams.info/soccer-streams-9",
+      "streams": [
+        "https://daffodil.formaturamaxi.com.br/dep.m3u8"
+      ]
+    },
+    {
+      "title": "Universitario vs Sport Huancayo",
+      "page": "https://roxiestreams.info/soccer-streams-11",
       "streams": []
     }
   ],

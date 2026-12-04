@@ -3,6 +3,12 @@
 https://daffodil.formaturamaxi.com.br/foxd.m3u8
 #EXTINF:-1 group-title="football",Al Nassr vs Al Quadisiya
 https://daffodil.formaturamaxi.com.br/fsp.m3u8
+#EXTINF:-1 group-title="football",Toulouse vs PSG
+https://daffodil.formaturamaxi.com.br/bein.m3u8
+#EXTINF:-1 group-title="football",Bologna vs Roma
+https://daffodil.formaturamaxi.com.br/beinhk.m3u8
+#EXTINF:-1 group-title="football",Deportivo AlavÃ©s vs Espanyol
+https://daffodil.formaturamaxi.com.br/dep.m3u8
 #EXTINF:-1 group-title="nba",Philadelphia 76ers vs Atlanta Hawks
 https://daffodil.formaturamaxi.com.br/nba.m3u8
 #EXTINF:-1 group-title="nhl",Chicago Blackhawks vs St. Louis Blues
