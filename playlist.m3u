@@ -1,31 +1,19 @@
 #EXTM3U
-#EXTINF:-1 group-title="football",Bolton Wanderers vs Blackburn Rovers
-https://daffodil.formaturamaxi.com.br/foxd.m3u8
-#EXTINF:-1 group-title="football",Bristol City vs Swansea City
-https://daffodil.formaturamaxi.com.br/foxd.m3u8
-#EXTINF:-1 group-title="football",Racing Santander vs Deportivo La CoruÃ±a
-https://daffodil.formaturamaxi.com.br/bein.m3u8
-#EXTINF:-1 group-title="football",Monza vs Como
-https://daffodil.formaturamaxi.com.br/beinhk.m3u8
+#EXTINF:-1 group-title="football",Chelsea vs Liverpool
+https://daffodil.formaturamaxi.com.br/nbcsn.m3u8
+#EXTINF:-1 group-title="football",Bristol vs Swansea
+https://daffodil.formaturamaxi.com.br/cbssn.m3u8
+#EXTINF:-1 group-title="football",Manchester United vs Coventry City
+https://daffodil.formaturamaxi.com.br/nbcsn.m3u8
 #EXTINF:-1 group-title="football",Charlton Athletic vs Birmingham City
-https://daffodil.formaturamaxi.com.br/foxd.m3u8
-#EXTINF:-1 group-title="football",Stoke City vs Queens Park Rangers
-https://daffodil.formaturamaxi.com.br/dep.m3u8
-#EXTINF:-1 group-title="football",Rayo Vallecano vs Levante
-https://daffodil.formaturamaxi.com.br/bein.m3u8
-#EXTINF:-1 group-title="football",Nacional vs Benfica
-https://daffodil.formaturamaxi.com.br/fana.m3u8
-#EXTINF:-1 group-title="football",Villarreal vs Real Sociedad
-https://daffodil.formaturamaxi.com.br/bein.m3u8
-#EXTINF:-1 group-title="football",Barcelona vs Celta De Vigo
-https://daffodil.formaturamaxi.com.br/bein.m3u8
-#EXTINF:-1 group-title="nba",Philadelphia 76ers vs Atlanta Hawks
-https://daffodil.formaturamaxi.com.br/nba.m3u8
-#EXTINF:-1 group-title="nfl",Louisiana Tech vs Georgia Southern
+https://daffodil.formaturamaxi.com.br/cbssn.m3u8
+#EXTINF:-1 group-title="nfl",Toledo vs Buffalo
 https://daffodil.formaturamaxi.com.br/ncaa2.m3u8
-#EXTINF:-1 group-title="nhl",San Jose Sharks vs New York Islanders
-https://daffodil.formaturamaxi.com.br/nhl.m3u8
-#EXTINF:-1 group-title="nhl",Chicago Blackhawks vs St. Louis Blues
-https://daffodil.formaturamaxi.com.br/nhl2.m3u8
-#EXTINF:-1 group-title="nhl",Buffalo Sabres vs Vancouver Canucks
-https://daffodil.formaturamaxi.com.br/nhl3.m3u8
+#EXTINF:-1 group-title="nhl",Washington Capitals vs Calgary Flames
+https://daffodil.formaturamaxi.com.br/nhl5.m3u8
+#EXTINF:-1 group-title="fighting",Walker vs. Rocha: Wolf at the Door
+https://daffodil.formaturamaxi.com.br/ppv.m3u8
+#EXTINF:-1 group-title="fighting",The Show Before the Show
+https://daffodil.formaturamaxi.com.br/ppv.m3u8
+#EXTINF:-1 group-title="fighting",PFL MENA 12: Al Khobar
+https://daffodil.formaturamaxi.com.br/ppv.m3u8
