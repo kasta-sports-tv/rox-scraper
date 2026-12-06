@@ -179,12 +179,16 @@
     {
       "title": "Boston Celtics vs Detroit Pistons",
       "page": "https://roxiestreams.info/nba-streams-1",
-      "streams": []
+      "streams": [
+        "https://daffodil.formaturamaxi.com.br/nba.m3u8"
+      ]
     },
     {
       "title": "Memphis Grizzlies vs Portland Trail Blazers",
       "page": "https://roxiestreams.info/nba-streams-2",
-      "streams": []
+      "streams": [
+        "https://daffodil.formaturamaxi.com.br/nba.m3u8"
+      ]
     }
   ],
   "nfl": [
@@ -196,9 +200,7 @@
     {
       "title": "Toledo vs Buffalo",
       "page": "https://roxiestreams.info/ncaa-streams-2",
-      "streams": [
-        "https://daffodil.formaturamaxi.com.br/ncaa2.m3u8"
-      ]
+      "streams": []
     },
     {
       "title": "Texas vs Georgia",
@@ -276,7 +278,7 @@
     },
     {
       "title": "Dallas Stars vs Vancouver Canucks",
-      "page": "https://roxiestreams.info/nhl-streams-12",
+      "page": "https://roxiestreams.info/nhl-streams-8",
       "streams": []
     }
   ],
@@ -284,33 +286,36 @@
     {
       "title": "Walker vs. Rocha: Wolf at the Door",
       "page": "https://roxiestreams.info/ppv-streams-1",
+      "streams": []
+    },
+    {
+      "title": "Benavidez vs. Cieslak & Tszyu",
+      "page": "https://roxiestreams.info/ppv-streams-2",
       "streams": [
-        "https://daffodil.formaturamaxi.com.br/ppv.m3u8"
+        "https://daffodil.formaturamaxi.com.br/ppv2.m3u8"
       ]
     },
     {
-      "title": "Benavidez vs. Cieslak",
-      "page": "https://roxiestreams.info/ppv-streams-2",
+      "title": "Fury FC 126",
+      "page": "https://roxiestreams.info/ppv-streams-1",
       "streams": []
     },
     {
       "title": "The Show Before the Show",
       "page": "https://roxiestreams.info/ppv-streams-1",
-      "streams": [
-        "https://daffodil.formaturamaxi.com.br/ppv.m3u8"
-      ]
+      "streams": []
     },
     {
       "title": "PFL MENA 12: Al Khobar",
       "page": "https://roxiestreams.info/ppv-streams-1",
-      "streams": [
-        "https://daffodil.formaturamaxi.com.br/ppv.m3u8"
-      ]
+      "streams": []
     },
     {
       "title": "Project Series: Diaz vs. Chaves",
       "page": "https://roxiestreams.info/ppv-streams-2",
-      "streams": []
+      "streams": [
+        "https://daffodil.formaturamaxi.com.br/ppv2.m3u8"
+      ]
     }
   ],
   "motorsports": []

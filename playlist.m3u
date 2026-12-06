@@ -7,13 +7,13 @@ https://daffodil.formaturamaxi.com.br/cbssn.m3u8
 https://daffodil.formaturamaxi.com.br/nbcsn.m3u8
 #EXTINF:-1 group-title="football",Charlton Athletic vs Birmingham City
 https://daffodil.formaturamaxi.com.br/cbssn.m3u8
-#EXTINF:-1 group-title="nfl",Toledo vs Buffalo
-https://daffodil.formaturamaxi.com.br/ncaa2.m3u8
+#EXTINF:-1 group-title="nba",Boston Celtics vs Detroit Pistons
+https://daffodil.formaturamaxi.com.br/nba.m3u8
+#EXTINF:-1 group-title="nba",Memphis Grizzlies vs Portland Trail Blazers
+https://daffodil.formaturamaxi.com.br/nba.m3u8
 #EXTINF:-1 group-title="nhl",Washington Capitals vs Calgary Flames
 https://daffodil.formaturamaxi.com.br/nhl5.m3u8
-#EXTINF:-1 group-title="fighting",Walker vs. Rocha: Wolf at the Door
-https://daffodil.formaturamaxi.com.br/ppv.m3u8
-#EXTINF:-1 group-title="fighting",The Show Before the Show
-https://daffodil.formaturamaxi.com.br/ppv.m3u8
-#EXTINF:-1 group-title="fighting",PFL MENA 12: Al Khobar
-https://daffodil.formaturamaxi.com.br/ppv.m3u8
+#EXTINF:-1 group-title="fighting",Benavidez vs. Cieslak & Tszyu
+https://daffodil.formaturamaxi.com.br/ppv2.m3u8
+#EXTINF:-1 group-title="fighting",Project Series: Diaz vs. Chaves
+https://daffodil.formaturamaxi.com.br/ppv2.m3u8
