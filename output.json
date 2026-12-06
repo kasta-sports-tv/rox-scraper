@@ -32,9 +32,7 @@
     {
       "title": "Everton vs Fulham",
       "page": "https://roxiestreams.info/soccer-streams-5",
-      "streams": [
-        "https://daffodil.formaturamaxi.com.br/now.m3u8"
-      ]
+      "streams": []
     },
     {
       "title": "Newcastle vs Sunderland",
@@ -96,6 +94,11 @@
     {
       "title": "Juventus vs Udinese",
       "page": "https://roxiestreams.info/soccer-streams-12",
+      "streams": []
+    },
+    {
+      "title": "Charlotte vs Cincinnati",
+      "page": "https://roxiestreams.info/soccer-streams-22",
       "streams": []
     },
     {
@@ -201,7 +204,9 @@
     {
       "title": "Detroit Lions vs Atlanta Falcons",
       "page": "https://roxiestreams.info/nfl-streams-1",
-      "streams": []
+      "streams": [
+        "https://daffodil.formaturamaxi.com.br/nfl.m3u8"
+      ]
     },
     {
       "title": "Jacksonville Jaguars vs Chicago Bears",
@@ -211,7 +216,9 @@
     {
       "title": "Cincinnati Bengals vs Cleveland Browns",
       "page": "https://roxiestreams.info/nfl-streams-3",
-      "streams": []
+      "streams": [
+        "https://daffodil.formaturamaxi.com.br/nfl3.m3u8"
+      ]
     },
     {
       "title": "Washington Commanders vs Tennessee Titans",
@@ -246,17 +253,23 @@
     {
       "title": "Carolina Panthers vs Minnesota Vikings",
       "page": "https://roxiestreams.info/nfl-streams-10",
-      "streams": []
+      "streams": [
+        "https://daffodil.formaturamaxi.com.br/nfl.m3u8"
+      ]
     },
     {
       "title": "Buffalo Bills vs New England Patriots",
       "page": "https://roxiestreams.info/nfl-streams-11",
-      "streams": []
+      "streams": [
+        "https://daffodil.formaturamaxi.com.br/nfl.m3u8"
+      ]
     },
     {
       "title": "Houston Texans vs Pittsburgh Steelers",
       "page": "https://roxiestreams.info/nfl-streams-12",
-      "streams": []
+      "streams": [
+        "https://daffodil.formaturamaxi.com.br/nfl.m3u8"
+      ]
     }
   ],
   "nhl": [
