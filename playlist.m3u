@@ -5,13 +5,13 @@ https://daffodil.formaturamaxi.com.br/cbssn.m3u8
 https://daffodil.formaturamaxi.com.br/foot.m3u8
 #EXTINF:-1 group-title="football",Lazio vs Atalanta
 https://daffodil.formaturamaxi.com.br/cbssn.m3u8
-#EXTINF:-1 group-title="nfl",Detroit Lions vs Atlanta Falcons
-https://daffodil.formaturamaxi.com.br/nfl.m3u8
-#EXTINF:-1 group-title="nfl",Cincinnati Bengals vs Cleveland Browns
-https://daffodil.formaturamaxi.com.br/nfl3.m3u8
-#EXTINF:-1 group-title="nfl",Carolina Panthers vs Minnesota Vikings
-https://daffodil.formaturamaxi.com.br/nfl.m3u8
+#EXTINF:-1 group-title="nba",Sacramento Kings vs Denver Nuggets
+https://daffodil.formaturamaxi.com.br/nba7.m3u8
+#EXTINF:-1 group-title="nfl",Jacksonville Jaguars vs Chicago Bears
+https://daffodil.formaturamaxi.com.br/nfl2.m3u8
 #EXTINF:-1 group-title="nfl",Buffalo Bills vs New England Patriots
-https://daffodil.formaturamaxi.com.br/nfl.m3u8
+https://daffodil.formaturamaxi.com.br/nfl2.m3u8
 #EXTINF:-1 group-title="nfl",Houston Texans vs Pittsburgh Steelers
-https://daffodil.formaturamaxi.com.br/nfl.m3u8
+https://daffodil.formaturamaxi.com.br/nfl2.m3u8
+#EXTINF:-1 group-title="nhl",Winnipeg Jets vs Anaheim Ducks
+https://daffodil.formaturamaxi.com.br/nhl5.m3u8
