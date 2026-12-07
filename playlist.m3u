@@ -1,17 +1,7 @@
 #EXTM3U
-#EXTINF:-1 group-title="football",Genoa vs Torino
+#EXTINF:-1 group-title="football",Venezia vs Sassuolo
+https://daffodil.formaturamaxi.com.br/golazo.m3u8
+#EXTINF:-1 group-title="football",Fiorentina vs Cagliari
+https://daffodil.formaturamaxi.com.br/golazo.m3u8
+#EXTINF:-1 group-title="football",Hibernian vs Rangers
 https://daffodil.formaturamaxi.com.br/cbssn.m3u8
-#EXTINF:-1 group-title="football",Burnley vs Preston North End
-https://daffodil.formaturamaxi.com.br/foot.m3u8
-#EXTINF:-1 group-title="football",Lazio vs Atalanta
-https://daffodil.formaturamaxi.com.br/cbssn.m3u8
-#EXTINF:-1 group-title="nba",Sacramento Kings vs Denver Nuggets
-https://daffodil.formaturamaxi.com.br/nba7.m3u8
-#EXTINF:-1 group-title="nfl",Jacksonville Jaguars vs Chicago Bears
-https://daffodil.formaturamaxi.com.br/nfl2.m3u8
-#EXTINF:-1 group-title="nfl",Buffalo Bills vs New England Patriots
-https://daffodil.formaturamaxi.com.br/nfl2.m3u8
-#EXTINF:-1 group-title="nfl",Houston Texans vs Pittsburgh Steelers
-https://daffodil.formaturamaxi.com.br/nfl2.m3u8
-#EXTINF:-1 group-title="nhl",Winnipeg Jets vs Anaheim Ducks
-https://daffodil.formaturamaxi.com.br/nhl5.m3u8
