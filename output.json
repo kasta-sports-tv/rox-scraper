@@ -3,9 +3,7 @@
     {
       "title": "Venezia vs Sassuolo",
       "page": "https://roxiestreams.info/soccer-streams-1",
-      "streams": [
-        "https://daffodil.formaturamaxi.com.br/golazo.m3u8"
-      ]
+      "streams": []
     },
     {
       "title": "Guiseley vs Notts County",
@@ -15,9 +13,7 @@
     {
       "title": "Fiorentina vs Cagliari",
       "page": "https://roxiestreams.info/soccer-streams-1",
-      "streams": [
-        "https://daffodil.formaturamaxi.com.br/golazo.m3u8"
-      ]
+      "streams": []
     },
     {
       "title": "Sevilla vs MÃ¡laga",
@@ -37,7 +33,9 @@
     {
       "title": "Miami Heat vs Indiana Pacers",
       "page": "https://roxiestreams.info/nba-streams-1",
-      "streams": []
+      "streams": [
+        "https://daffodil.formaturamaxi.com.br/nba.m3u8"
+      ]
     },
     {
       "title": "Charlotte Hornets vs Toronto Raptors",
@@ -47,7 +45,9 @@
     {
       "title": "Brooklyn Nets vs Chicago Bulls",
       "page": "https://roxiestreams.info/nba-streams-3",
-      "streams": []
+      "streams": [
+        "https://daffodil.formaturamaxi.com.br/nba3.m3u8"
+      ]
     },
     {
       "title": "Golden State Warriors vs New Orleans Pelicans",
@@ -59,7 +59,9 @@
     {
       "title": "Dallas Cowboys vs Seattle Seahawks",
       "page": "https://roxiestreams.info/nfl-streams-1",
-      "streams": []
+      "streams": [
+        "https://daffodil.formaturamaxi.com.br/nfl.m3u8"
+      ]
     }
   ],
   "nhl": [
@@ -71,7 +73,9 @@
     {
       "title": "Columbus Blue Jackets vs Tampa Bay Lightning",
       "page": "https://roxiestreams.info/nhl-streams-2",
-      "streams": []
+      "streams": [
+        "https://daffodil.formaturamaxi.com.br/nhl2.m3u8"
+      ]
     },
     {
       "title": "New Jersey Devils vs New York Rangers",
