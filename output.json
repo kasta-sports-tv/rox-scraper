@@ -4,14 +4,14 @@
       "title": "Viking vs Feyenoord",
       "page": "https://roxiestreams.info/soccer-streams-1",
       "streams": [
-        "https://daffodil.sandhost.qzz.io/golazo.m3u8"
+        "https://daffodil.formaturamaxi.com.br/golazo.m3u8"
       ]
     },
     {
       "title": "Villarreal vs Sabah",
       "page": "https://roxiestreams.info/soccer-streams-2",
       "streams": [
-        "https://daffodil.sandhost.qzz.io/one.m3u8"
+        "https://daffodil.formaturamaxi.com.br/one.m3u8"
       ]
     },
     {
@@ -43,7 +43,7 @@
       "title": "Roma vs Sporting CP",
       "page": "https://roxiestreams.info/soccer-streams-7",
       "streams": [
-        "https://daffodil.sandhost.qzz.io/golazo.m3u8"
+        "https://daffodil.formaturamaxi.com.br/golazo.m3u8"
       ]
     },
     {
@@ -65,7 +65,7 @@
       "title": "Bayern MÃ¼nchen vs Slavia Praha",
       "page": "https://roxiestreams.info/soccer-streams-2",
       "streams": [
-        "https://daffodil.sandhost.qzz.io/one.m3u8"
+        "https://daffodil.formaturamaxi.com.br/one.m3u8"
       ]
     },
     {
@@ -77,7 +77,7 @@
       "title": "Napoli vs Club Brugge",
       "page": "https://roxiestreams.info/soccer-streams-13",
       "streams": [
-        "https://daffodil.sandhost.qzz.io/cbssn.m3u8"
+        "https://daffodil.formaturamaxi.com.br/cbssn.m3u8"
       ]
     },
     {
@@ -96,12 +96,16 @@
     {
       "title": "Boston Celtics vs Atlanta Hawks",
       "page": "https://roxiestreams.info/nba-streams-1",
-      "streams": []
+      "streams": [
+        "https://daffodil.formaturamaxi.com.br/nba.m3u8"
+      ]
     },
     {
       "title": "San Antonio Spurs vs Memphis Grizzlies",
       "page": "https://roxiestreams.info/nba-streams-2",
-      "streams": []
+      "streams": [
+        "https://daffodil.formaturamaxi.com.br/nba.m3u8"
+      ]
     }
   ],
   "nfl": [
@@ -109,7 +113,7 @@
       "title": "Minnesota Vikings vs New England Patriots",
       "page": "https://roxiestreams.info/nfl-streams-1",
       "streams": [
-        "https://daffodil.sandhost.qzz.io/nfl.m3u8"
+        "https://daffodil.formaturamaxi.com.br/nfl.m3u8"
       ]
     }
   ],
@@ -117,19 +121,23 @@
     {
       "title": "Vegas Golden Knights vs Montreal Canadiens",
       "page": "https://roxiestreams.info/nhl-streams-1",
-      "streams": []
+      "streams": [
+        "https://daffodil.formaturamaxi.com.br/nhl.m3u8"
+      ]
     },
     {
       "title": "Anaheim Ducks vs Ottawa Senators",
       "page": "https://roxiestreams.info/nhl-streams-2",
       "streams": [
-        "https://daffodil.sandhost.qzz.io/nhl2.m3u8"
+        "https://daffodil.formaturamaxi.com.br/nhl2.m3u8"
       ]
     },
     {
       "title": "Boston Bruins vs Florida Panthers",
       "page": "https://roxiestreams.info/nhl-streams-3",
-      "streams": []
+      "streams": [
+        "https://daffodil.formaturamaxi.com.br/nhl3.m3u8"
+      ]
     },
     {
       "title": "New York Rangers vs Carolina Hurricanes",
