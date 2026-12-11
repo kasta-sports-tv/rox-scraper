@@ -1,21 +1,3 @@
 #EXTM3U
-#EXTINF:-1 group-title="football",Marseille vs Celta Vigo
-https://daffodil.formaturamaxi.com.br/cbssn.m3u8
-#EXTINF:-1 group-title="football",Bournemouth vs Viktoria PlzeÅ
-https://daffodil.formaturamaxi.com.br/tnt.m3u8
-#EXTINF:-1 group-title="football",Brighton vs Monaco
-https://daffodil.formaturamaxi.com.br/tnt3.m3u8
-#EXTINF:-1 group-title="football",Lyon vs USG
-https://daffodil.formaturamaxi.com.br/cbssn.m3u8
-#EXTINF:-1 group-title="nba",Portland Trail Blazers vs Dallas Mavericks
-https://daffodil.formaturamaxi.com.br/nba8.m3u8
-#EXTINF:-1 group-title="nba",Minnesota Timberwolves vs Sacramento Kings
-https://daffodil.formaturamaxi.com.br/nba12.m3u8
-#EXTINF:-1 group-title="nfl",Minnesota Vikings vs New England Patriots
-https://daffodil.formaturamaxi.com.br/abbiecadabri.m3u8
-#EXTINF:-1 group-title="nhl",Edmonton Oilers vs Buffalo Sabres
+#EXTINF:-1 group-title="nhl",New York Rangers vs Detroit Red Wings
 https://daffodil.formaturamaxi.com.br/nhl.m3u8
-#EXTINF:-1 group-title="nhl",Pittsburgh Penguins vs Florida Panthers
-https://daffodil.formaturamaxi.com.br/nhl5.m3u8
-#EXTINF:-1 group-title="nhl",Washington Capitals vs Seattle Kraken
-https://daffodil.formaturamaxi.com.br/nhl5.m3u8
