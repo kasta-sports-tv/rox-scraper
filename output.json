@@ -3,17 +3,23 @@
     {
       "title": "Al Kholood vs Al Hilal",
       "page": "https://roxiestreams.info/soccer-streams-1",
-      "streams": []
+      "streams": [
+        "https://daffodil.formaturamaxi.com.br/dep.m3u8"
+      ]
     },
     {
       "title": "Al Ittihad vs Al-Ahli",
       "page": "https://roxiestreams.info/soccer-streams-1",
-      "streams": []
+      "streams": [
+        "https://daffodil.formaturamaxi.com.br/dep.m3u8"
+      ]
     },
     {
       "title": "Hamburger SV vs Schalke 04",
       "page": "https://roxiestreams.info/soccer-streams-3",
-      "streams": []
+      "streams": [
+        "https://daffodil.formaturamaxi.com.br/one.m3u8"
+      ]
     },
     {
       "title": "Udinese vs Frosinone",
@@ -23,12 +29,16 @@
     {
       "title": "Auxerre vs Toulouse",
       "page": "https://roxiestreams.info/soccer-streams-5",
-      "streams": []
+      "streams": [
+        "https://daffodil.formaturamaxi.com.br/beines.m3u8"
+      ]
     },
     {
       "title": "Elche vs Sevilla",
       "page": "https://roxiestreams.info/soccer-streams-6",
-      "streams": []
+      "streams": [
+        "https://daffodil.formaturamaxi.com.br/deportes.m3u8"
+      ]
     },
     {
       "title": "Bolton Wanderers vs Wrexham",

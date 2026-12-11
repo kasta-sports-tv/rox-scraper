@@ -1,3 +1,13 @@
 #EXTM3U
+#EXTINF:-1 group-title="football",Al Kholood vs Al Hilal
+https://daffodil.formaturamaxi.com.br/dep.m3u8
+#EXTINF:-1 group-title="football",Al Ittihad vs Al-Ahli
+https://daffodil.formaturamaxi.com.br/dep.m3u8
+#EXTINF:-1 group-title="football",Hamburger SV vs Schalke 04
+https://daffodil.formaturamaxi.com.br/one.m3u8
+#EXTINF:-1 group-title="football",Auxerre vs Toulouse
+https://daffodil.formaturamaxi.com.br/beines.m3u8
+#EXTINF:-1 group-title="football",Elche vs Sevilla
+https://daffodil.formaturamaxi.com.br/deportes.m3u8
 #EXTINF:-1 group-title="nhl",New York Rangers vs Detroit Red Wings
 https://daffodil.formaturamaxi.com.br/nhl.m3u8
