@@ -1,15 +1,29 @@
 #EXTM3U
-#EXTINF:-1 group-title="football",Al Kholood vs Al Hilal
-https://daffodil.formaturamaxi.com.br/dep.m3u8
-#EXTINF:-1 group-title="football",Al Ittihad vs Al-Ahli
-https://daffodil.formaturamaxi.com.br/dep.m3u8
-#EXTINF:-1 group-title="football",Hamburger SV vs Schalke 04
-https://daffodil.formaturamaxi.com.br/one.m3u8
-#EXTINF:-1 group-title="football",Udinese vs Frosinone
-https://daffodil.formaturamaxi.com.br/beinhk.m3u8
-#EXTINF:-1 group-title="football",Auxerre vs Toulouse
-https://daffodil.formaturamaxi.com.br/beines.m3u8
-#EXTINF:-1 group-title="football",Elche vs Sevilla
-https://daffodil.formaturamaxi.com.br/deportes.m3u8
-#EXTINF:-1 group-title="nhl",New York Rangers vs Detroit Red Wings
-https://daffodil.formaturamaxi.com.br/nhl.m3u8
+#EXTINF:-1 group-title="football",Preston North End vs Middlesbrough
+https://daffodil.sandhost.qzz.io/foot.m3u8
+#EXTINF:-1 group-title="football",Stoke vs West Bromwich
+https://daffodil.sandhost.qzz.io/main.m3u8
+#EXTINF:-1 group-title="football",Levante vs Deportivo AlavÃ©s
+https://daffodil.sandhost.qzz.io/dep.m3u8
+#EXTINF:-1 group-title="football",Dortmund vs Augsburg
+https://daffodil.sandhost.qzz.io/one.m3u8
+#EXTINF:-1 group-title="football",Wolves vs Millwall
+https://daffodil.sandhost.qzz.io/golazo.m3u8
+#EXTINF:-1 group-title="football",Villarreal vs Rayo Vallecano
+https://daffodil.sandhost.qzz.io/dep.m3u8
+#EXTINF:-1 group-title="football",PSG vs Paris
+https://daffodil.sandhost.qzz.io/beines.m3u8
+#EXTINF:-1 group-title="football",Palmeiras vs Mamelodi Sundowns
+https://daffodil.sandhost.qzz.io/tnt3.m3u8
+#EXTINF:-1 group-title="football",M'gladbach vs Frankfurt
+https://daffodil.sandhost.qzz.io/one.m3u8
+#EXTINF:-1 group-title="football",MÃ¡laga vs Barcelona
+https://daffodil.sandhost.qzz.io/dep.m3u8
+#EXTINF:-1 group-title="football",Nice vs Lens
+https://daffodil.sandhost.qzz.io/tnt3.m3u8
+#EXTINF:-1 group-title="football",Real Betis vs Racing Santander
+https://daffodil.sandhost.qzz.io/dep.m3u8
+#EXTINF:-1 group-title="football",Vancouver Whitecaps vs St. Louis City
+https://daffodil.sandhost.qzz.io/main.m3u8
+#EXTINF:-1 group-title="nba",Atlanta Hawks vs Portland Trail Blazers
+https://daffodil.sandhost.qzz.io/nba8.m3u8
