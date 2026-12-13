@@ -1,33 +1,15 @@
 #EXTM3U
-#EXTINF:-1 group-title="football",Stoke vs West Bromwich
-https://daffodil.formaturamaxi.com.br/main.m3u8
-#EXTINF:-1 group-title="football",Levante vs Deportivo AlavÃ©s
-https://daffodil.formaturamaxi.com.br/dep.m3u8
-#EXTINF:-1 group-title="football",Dortmund vs Augsburg
-https://daffodil.formaturamaxi.com.br/one.m3u8
-#EXTINF:-1 group-title="football",Villarreal vs Rayo Vallecano
-https://daffodil.formaturamaxi.com.br/dep.m3u8
-#EXTINF:-1 group-title="football",Al Nassr vs Al Shabab
-https://daffodil.formaturamaxi.com.br/fsp.m3u8
-#EXTINF:-1 group-title="football",Palmeiras vs Mamelodi Sundowns
-https://daffodil.formaturamaxi.com.br/beines.m3u8
-#EXTINF:-1 group-title="football",M'gladbach vs Frankfurt
-https://daffodil.formaturamaxi.com.br/one.m3u8
-#EXTINF:-1 group-title="football",MÃ¡laga vs Barcelona
-https://daffodil.formaturamaxi.com.br/dep.m3u8
-#EXTINF:-1 group-title="football",Manchester City vs Chelsea
-https://daffodil.formaturamaxi.com.br/main.m3u8
-#EXTINF:-1 group-title="football",Nice vs Lens
-https://daffodil.formaturamaxi.com.br/beines.m3u8
-#EXTINF:-1 group-title="football",Real Betis vs Racing Santander
-https://daffodil.formaturamaxi.com.br/dep.m3u8
-#EXTINF:-1 group-title="nba",Milwaukee Bucks vs Memphis Grizzlies
-https://daffodil.formaturamaxi.com.br/nba.m3u8
-#EXTINF:-1 group-title="nba",Charlotte Hornets vs Washington Wizards
-https://daffodil.formaturamaxi.com.br/nba2.m3u8
-#EXTINF:-1 group-title="nba",Atlanta Hawks vs Portland Trail Blazers
-https://daffodil.formaturamaxi.com.br/nba8.m3u8
-#EXTINF:-1 group-title="nhl",Montreal Canadiens vs Columbus Blue Jackets
-https://daffodil.formaturamaxi.com.br/nhl2.m3u8
-#EXTINF:-1 group-title="nhl",Anaheim Ducks vs Buffalo Sabres
-https://daffodil.formaturamaxi.com.br/nhl5.m3u8
+#EXTINF:-1 group-title="football",Sunderland vs Nottingham
+https://daffodil.sandhost.qzz.io/sky4.m3u8
+#EXTINF:-1 group-title="nba",Boston Celtics vs Brooklyn Nets
+https://daffodil.sandhost.qzz.io/nba.m3u8
+#EXTINF:-1 group-title="nba",Toronto Raptors vs Oklahoma City Thunder
+https://daffodil.sandhost.qzz.io/nba2.m3u8
+#EXTINF:-1 group-title="nfl",Chicago Bears vs Miami Dolphins
+https://daffodil.sandhost.qzz.io/nfl4.m3u8
+#EXTINF:-1 group-title="nfl",New Orleans Saints vs Carolina Panthers
+https://daffodil.sandhost.qzz.io/nfl8.m3u8
+#EXTINF:-1 group-title="nfl",Tampa Bay Buccaneers vs Baltimore Ravens
+https://daffodil.sandhost.qzz.io/nfl9.m3u8
+#EXTINF:-1 group-title="nfl",Los Angeles Rams vs San Francisco 49ers
+https://daffodil.sandhost.qzz.io/nfl4.m3u8
