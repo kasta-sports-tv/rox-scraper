@@ -3,10 +3,7 @@
     {
       "title": "Gaziantep FK vs BeÅiktaÅ",
       "page": "https://roxiestreams.info/soccer-streams-1",
-      "streams": [
-        "https://daffodil.formaturamaxi.com.br/beines.m3u8",
-        "https://daffodil.formaturamaxi.com.br/bein.m3u8"
-      ]
+      "streams": []
     },
     {
       "title": "Atalanta vs Genoa",
@@ -16,10 +13,7 @@
     {
       "title": "Juventus vs Monza",
       "page": "https://roxiestreams.info/soccer-streams-3",
-      "streams": [
-        "https://daffodil.formaturamaxi.com.br/beines.m3u8",
-        "https://daffodil.formaturamaxi.com.br/bein.m3u8"
-      ]
+      "streams": []
     },
     {
       "title": "Espanyol vs Celta De Vigo",
@@ -34,10 +28,7 @@
     {
       "title": "Benfica vs Sporting Braga",
       "page": "https://roxiestreams.info/soccer-streams-1",
-      "streams": [
-        "https://daffodil.formaturamaxi.com.br/beines.m3u8",
-        "https://daffodil.formaturamaxi.com.br/bein.m3u8"
-      ]
+      "streams": []
     }
   ],
   "mlb": [],
@@ -109,9 +100,7 @@
     {
       "title": "Buffalo Sabres vs Ottawa Senators",
       "page": "https://roxiestreams.info/nhl-streams-1",
-      "streams": [
-        "https://daffodil.formaturamaxi.com.br/nhl.m3u8"
-      ]
+      "streams": []
     },
     {
       "title": "Florida Panthers vs Philadelphia Flyers",
@@ -138,16 +127,12 @@
     {
       "title": "WWE RAW (Double Header)",
       "page": "https://roxiestreams.info/wwe-streams",
-      "streams": [
-        "https://daffodil.formaturamaxi.com.br/wwe.m3u8"
-      ]
+      "streams": []
     },
     {
       "title": "WWE RAW (Double Header)",
       "page": "https://roxiestreams.info/wwe-streams",
-      "streams": [
-        "https://daffodil.formaturamaxi.com.br/wwe.m3u8"
-      ]
+      "streams": []
     }
   ],
   "motorsports": []
