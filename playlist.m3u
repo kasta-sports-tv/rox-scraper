@@ -1,27 +1,17 @@
 #EXTM3U
-#EXTINF:-1 group-title="football",Al-Ahli vs Al Ittifaq
+#EXTINF:-1 group-title="football",Al Nassr vs Al-Fayha
 https://daffodil.formaturamaxi.com.br/fs2.m3u8
-#EXTINF:-1 group-title="football",Zamora vs Real Betis
+#EXTINF:-1 group-title="football",PSG vs Mamelodi Sundowns
+https://daffodil.formaturamaxi.com.br/bein.m3u8
+#EXTINF:-1 group-title="football",Crystal Palace vs Sunderland
+https://daffodil.formaturamaxi.com.br/golazo.m3u8
+#EXTINF:-1 group-title="football",Arosa vs AtlÃ©tico Madrid
 https://daffodil.formaturamaxi.com.br/prem1.m3u8
-#EXTINF:-1 group-title="football",Bologna vs Palermo
-https://daffodil.formaturamaxi.com.br/cbssn.m3u8
-#EXTINF:-1 group-title="football",Manchester City vs Bradford
-https://daffodil.formaturamaxi.com.br/foot.m3u8
-#EXTINF:-1 group-title="nba",San Antonio Spurs vs Cleveland Cavaliers
+#EXTINF:-1 group-title="football",Sporting CP vs AtlÃ©tico CP
+https://daffodil.formaturamaxi.com.br/bein.m3u8
+#EXTINF:-1 group-title="nba",Washington Wizards vs Boston Celtics
 https://daffodil.formaturamaxi.com.br/nba.m3u8
-#EXTINF:-1 group-title="nba",Denver Nuggets vs Portland Trail Blazers
+#EXTINF:-1 group-title="nba",Los Angeles Clippers vs Charlotte Hornets
 https://daffodil.formaturamaxi.com.br/nba.m3u8
-#EXTINF:-1 group-title="nfl",Kennesaw State vs Tulsa
-https://daffodil.formaturamaxi.com.br/ncaa.m3u8
-#EXTINF:-1 group-title="nfl",Buffalo vs North Texas
-https://daffodil.formaturamaxi.com.br/ncaa.m3u8
-#EXTINF:-1 group-title="nhl",Florida Panthers vs Boston Bruins
+#EXTINF:-1 group-title="nhl",New York Rangers vs Philadelphia Flyers
 https://daffodil.formaturamaxi.com.br/nhl.m3u8
-#EXTINF:-1 group-title="nhl",Calgary Flames vs Buffalo Sabres
-https://daffodil.formaturamaxi.com.br/nhl2.m3u8
-#EXTINF:-1 group-title="nhl",New York Rangers vs New Jersey Devils
-https://daffodil.formaturamaxi.com.br/nhl3.m3u8
-#EXTINF:-1 group-title="nhl",Washington Capitals vs Dallas Stars
-https://daffodil.formaturamaxi.com.br/nhl.m3u8
-#EXTINF:-1 group-title="fighting",WWE NXT
-https://daffodil.formaturamaxi.com.br/wwe.m3u8
