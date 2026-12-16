@@ -1,138 +1,155 @@
 {
   "soccer": [
     {
-      "title": "Gaziantep FK vs BeÅiktaÅ",
+      "title": "Al-Ahli vs Al Ittifaq",
       "page": "https://roxiestreams.info/soccer-streams-1",
-      "streams": []
+      "streams": [
+        "https://daffodil.formaturamaxi.com.br/fs2.m3u8"
+      ]
     },
     {
-      "title": "Atalanta vs Genoa",
+      "title": "Zamora vs Real Betis",
       "page": "https://roxiestreams.info/soccer-streams-2",
-      "streams": []
+      "streams": [
+        "https://daffodil.formaturamaxi.com.br/prem1.m3u8"
+      ]
     },
     {
-      "title": "Juventus vs Monza",
+      "title": "Colchester United vs Port Vale",
       "page": "https://roxiestreams.info/soccer-streams-3",
       "streams": []
     },
     {
-      "title": "Espanyol vs Celta De Vigo",
+      "title": "Doncaster Rovers vs Oxford",
       "page": "https://roxiestreams.info/soccer-streams-4",
       "streams": []
     },
     {
-      "title": "Hull City vs Tottenham Hotspur",
+      "title": "Barcelona vs Real Zaragoza",
       "page": "https://roxiestreams.info/soccer-streams-5",
       "streams": []
     },
     {
-      "title": "Benfica vs Sporting Braga",
-      "page": "https://roxiestreams.info/soccer-streams-1",
-      "streams": []
+      "title": "Bologna vs Palermo",
+      "page": "https://roxiestreams.info/soccer-streams-6",
+      "streams": [
+        "https://daffodil.formaturamaxi.com.br/cbssn.m3u8"
+      ]
+    },
+    {
+      "title": "Manchester City vs Bradford",
+      "page": "https://roxiestreams.info/soccer-streams-7",
+      "streams": [
+        "https://daffodil.formaturamaxi.com.br/foot.m3u8",
+        "https://daffodil.formaturamaxi.com.br/main.m3u8"
+      ]
     }
   ],
   "mlb": [],
   "nba": [
     {
-      "title": "Toronto Raptors vs Charlotte Hornets",
+      "title": "San Antonio Spurs vs Cleveland Cavaliers",
       "page": "https://roxiestreams.info/nba-streams-1",
-      "streams": []
+      "streams": [
+        "https://daffodil.formaturamaxi.com.br/nba.m3u8"
+      ]
     },
     {
-      "title": "Brooklyn Nets vs Detroit Pistons",
+      "title": "Denver Nuggets vs Portland Trail Blazers",
       "page": "https://roxiestreams.info/nba-streams-2",
-      "streams": []
-    },
-    {
-      "title": "Philadelphia 76ers vs Orlando Magic",
-      "page": "https://roxiestreams.info/nba-streams-3",
-      "streams": []
-    },
-    {
-      "title": "Washington Wizards vs Boston Celtics",
-      "page": "https://roxiestreams.info/nba-streams-4",
-      "streams": []
-    },
-    {
-      "title": "Miami Heat vs Chicago Bulls",
-      "page": "https://roxiestreams.info/nba-streams-5",
-      "streams": []
-    },
-    {
-      "title": "Milwaukee Bucks vs Dallas Mavericks",
-      "page": "https://roxiestreams.info/nba-streams-6",
-      "streams": []
-    },
-    {
-      "title": "Golden State Warriors vs Memphis Grizzlies",
-      "page": "https://roxiestreams.info/nba-streams-7",
-      "streams": []
-    },
-    {
-      "title": "New York Knicks vs Houston Rockets",
-      "page": "https://roxiestreams.info/nba-streams-8",
-      "streams": []
-    },
-    {
-      "title": "Atlanta Hawks vs Phoenix Suns",
-      "page": "https://roxiestreams.info/nba-streams-9",
-      "streams": []
-    },
-    {
-      "title": "Minnesota Timberwolves vs Utah Jazz",
-      "page": "https://roxiestreams.info/nba-streams-10",
-      "streams": []
-    },
-    {
-      "title": "New Orleans Pelicans vs Los Angeles Lakers",
-      "page": "https://roxiestreams.info/nba-streams-11",
-      "streams": []
+      "streams": [
+        "https://daffodil.formaturamaxi.com.br/nba.m3u8"
+      ]
     }
   ],
   "nfl": [
     {
-      "title": "Pittsburgh Steelers vs Jacksonville Jaguars",
-      "page": "https://roxiestreams.info/nfl-streams-1",
-      "streams": []
+      "title": "Kennesaw State vs Tulsa",
+      "page": "https://roxiestreams.info/ncaa-streams-1",
+      "streams": [
+        "https://daffodil.formaturamaxi.com.br/ncaa.m3u8"
+      ]
+    },
+    {
+      "title": "Buffalo vs North Texas",
+      "page": "https://roxiestreams.info/ncaa-streams-1",
+      "streams": [
+        "https://daffodil.formaturamaxi.com.br/ncaa.m3u8"
+      ]
     }
   ],
   "nhl": [
     {
-      "title": "Buffalo Sabres vs Ottawa Senators",
+      "title": "Florida Panthers vs Boston Bruins",
       "page": "https://roxiestreams.info/nhl-streams-1",
-      "streams": []
+      "streams": [
+        "https://daffodil.formaturamaxi.com.br/nhl.m3u8"
+      ]
     },
     {
-      "title": "Florida Panthers vs Philadelphia Flyers",
+      "title": "Calgary Flames vs Buffalo Sabres",
       "page": "https://roxiestreams.info/nhl-streams-2",
-      "streams": []
+      "streams": [
+        "https://daffodil.formaturamaxi.com.br/nhl2.m3u8"
+      ]
     },
     {
-      "title": "Edmonton Oilers vs Montreal Canadiens",
+      "title": "New York Rangers vs New Jersey Devils",
       "page": "https://roxiestreams.info/nhl-streams-3",
-      "streams": []
+      "streams": [
+        "https://daffodil.formaturamaxi.com.br/nhl3.m3u8"
+      ]
     },
     {
-      "title": "Utah Mammoth vs Colorado Avalanche",
+      "title": "Tampa Bay Lightning vs Pittsburgh Penguins",
       "page": "https://roxiestreams.info/nhl-streams-4",
       "streams": []
     },
     {
-      "title": "Vancouver Canucks vs San Jose Sharks",
+      "title": "Carolina Hurricanes vs Columbus Blue Jackets",
       "page": "https://roxiestreams.info/nhl-streams-5",
       "streams": []
+    },
+    {
+      "title": "Los Angeles Kings vs Detroit Red Wings",
+      "page": "https://roxiestreams.info/nhl-streams-6",
+      "streams": []
+    },
+    {
+      "title": "Winnipeg Jets vs St. Louis Blues",
+      "page": "https://roxiestreams.info/nhl-streams-7",
+      "streams": []
+    },
+    {
+      "title": "Seattle Kraken vs Nashville Predators",
+      "page": "https://roxiestreams.info/nhl-streams-8",
+      "streams": []
+    },
+    {
+      "title": "Toronto Maple Leafs vs Minnesota Wild",
+      "page": "https://roxiestreams.info/nhl-streams-9",
+      "streams": []
+    },
+    {
+      "title": "New York Islanders vs Utah Mammoth",
+      "page": "https://roxiestreams.info/nhl-streams-10",
+      "streams": []
+    },
+    {
+      "title": "Washington Capitals vs Dallas Stars",
+      "page": "https://roxiestreams.info/nhl-streams-1",
+      "streams": [
+        "https://daffodil.formaturamaxi.com.br/nhl.m3u8"
+      ]
     }
   ],
   "fighting": [
     {
-      "title": "WWE RAW (Double Header)",
+      "title": "WWE NXT",
       "page": "https://roxiestreams.info/wwe-streams",
-      "streams": []
-    },
-    {
-      "title": "WWE RAW (Double Header)",
-      "page": "https://roxiestreams.info/wwe-streams",
-      "streams": []
+      "streams": [
+        "https://daffodil.formaturamaxi.com.br/wwe.m3u8"
+      ]
     }
   ],
   "motorsports": []
