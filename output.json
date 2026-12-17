@@ -11,6 +11,7 @@
       "title": "PSG vs Mamelodi Sundowns",
       "page": "https://roxiestreams.info/soccer-streams-2",
       "streams": [
+        "https://daffodil.formaturamaxi.com.br/beines.m3u8",
         "https://daffodil.formaturamaxi.com.br/bein.m3u8"
       ]
     },
@@ -22,16 +23,12 @@
     {
       "title": "Crystal Palace vs Sunderland",
       "page": "https://roxiestreams.info/soccer-streams-4",
-      "streams": [
-        "https://daffodil.formaturamaxi.com.br/golazo.m3u8"
-      ]
+      "streams": []
     },
     {
       "title": "Arosa vs AtlÃ©tico Madrid",
       "page": "https://roxiestreams.info/soccer-streams-5",
-      "streams": [
-        "https://daffodil.formaturamaxi.com.br/prem1.m3u8"
-      ]
+      "streams": []
     },
     {
       "title": "Liverpool vs Bournemouth",
@@ -47,6 +44,7 @@
       "title": "Sporting CP vs AtlÃ©tico CP",
       "page": "https://roxiestreams.info/soccer-streams-2",
       "streams": [
+        "https://daffodil.formaturamaxi.com.br/beines.m3u8",
         "https://daffodil.formaturamaxi.com.br/bein.m3u8"
       ]
     }
@@ -61,7 +59,9 @@
     {
       "title": "Los Angeles Clippers vs Charlotte Hornets",
       "page": "https://roxiestreams.info/nba-streams-2",
-      "streams": []
+      "streams": [
+        "https://daffodil.formaturamaxi.com.br/nba2.m3u8"
+      ]
     },
     {
       "title": "Phoenix Suns vs Detroit Pistons",
@@ -76,12 +76,16 @@
     {
       "title": "Cleveland Cavaliers vs Orlando Magic",
       "page": "https://roxiestreams.info/nba-streams-5",
-      "streams": []
+      "streams": [
+        "https://daffodil.formaturamaxi.com.br/nba5.m3u8"
+      ]
     },
     {
       "title": "Dallas Mavericks vs Brooklyn Nets",
       "page": "https://roxiestreams.info/nba-streams-6",
-      "streams": []
+      "streams": [
+        "https://daffodil.formaturamaxi.com.br/nba6.m3u8"
+      ]
     },
     {
       "title": "San Antonio Spurs vs Toronto Raptors",
@@ -106,7 +110,9 @@
     {
       "title": "Sacramento Kings vs Oklahoma City Thunder",
       "page": "https://roxiestreams.info/nba-streams-11",
-      "streams": []
+      "streams": [
+        "https://daffodil.formaturamaxi.com.br/nba11.m3u8"
+      ]
     },
     {
       "title": "Milwaukee Bucks vs Houston Rockets",
@@ -115,7 +121,7 @@
     },
     {
       "title": "Los Angeles Lakers vs Minnesota Timberwolves",
-      "page": "https://roxiestreams.info/nba-streams-13",
+      "page": "https://roxiestreams.info/nba-streams-1",
       "streams": []
     }
   ],
@@ -123,7 +129,9 @@
     {
       "title": "South Alabama vs Fresno State",
       "page": "https://roxiestreams.info/ncaa-streams-1",
-      "streams": []
+      "streams": [
+        "https://daffodil.formaturamaxi.com.br/ncaa.m3u8"
+      ]
     }
   ],
   "nhl": [
@@ -144,10 +152,16 @@
     },
     {
       "title": "San Jose Sharks vs Vegas Golden Knights",
-      "page": "https://roxiestreams.info/nhl-streams-4",
+      "page": "https://roxiestreams.info/nhl-streams-1",
       "streams": []
     }
   ],
-  "fighting": [],
+  "fighting": [
+    {
+      "title": "WWE Worlds Collide: Doomsday",
+      "page": "https://roxiestreams.info/wwe-streams",
+      "streams": []
+    }
+  ],
   "motorsports": []
 }
